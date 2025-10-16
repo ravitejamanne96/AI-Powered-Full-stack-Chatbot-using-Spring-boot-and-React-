@@ -63,7 +63,7 @@ Before you begin, ensure you have the following installed on your machine:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/vikasrajputin/spring-ai-chatbot.git
+git clone https://github.com/<user-name>/spring-ai-chatbot.git
 cd spring-ai-chatbot
 ```
 
@@ -81,7 +81,7 @@ Before running the application, make sure to set up the environment variables fo
 1. **Create a `.env` file in the `spring-boot-ai-chatbot` directory**:
 
     ```bash
-    OPENAI_API_KEY=your_openai_api_key
+    Groq_API_KEY=your_groq_api_key
     ```
 
 2. **(Optional) Create a `.env` file in the `chatbot-ui` directory if needed**.
